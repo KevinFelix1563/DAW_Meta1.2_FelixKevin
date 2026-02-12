@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Mi Pagina Bootstrap</title>
+
+    <style>
+        .banner {
+            background-image: url("https://i0.wp.com/foodandpleasure.com/wp-content/uploads/2025/12/mexicali-foto-matt-gush-shutterstockcom.jpg?fit=1500%2C1000&ssl=1");
+            background-size: cover;
+            background-position: center;
+            height: 300px;
+        }
+
+        .overlay {
+            background-color: rgba(0, 0, 0, 0.1);
+            height: 100%;
+            width: 100%;
+        }
+    </style>    
+</head>
+<body>
+    <header>
+        <div class="banner">
+            <div class="overlay d-flex justify-content-center align-items-center">
+            <div class="text-center text-white">
+                <h1 class="display-3 fw-bold">Mexicali</h1>
+            </div>
+        </div>
+        </div>
+    </header>
+    
+   <div class="container my-5">
+    <div class="row g-2">
+        
+        <div class="col-md-6">
+            <div class="card mx-auto" style="height: 400px; width: 400px; overflow: hidden;">
+                
+                <img id="img1" src="https://picsum.photos/500/200" class="card-img-top h-50" style="object-fit: cover;">
+                
+                <div class="card-body overflow-auto"> <h5 class="card-title fw-bold">Carta 1</h5>
+                    <p class="card-text">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc facilisis quis ex
+                         vel accumsan. Quisque fringilla maximus maximus. Integer non pellentesque risus, sit
+                          amet dignissim tellus. 
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+             <div class="card mx-auto" style="height: 400px; width: 400px; overflow: hidden;">
+                <img id="img2" src="https://picsum.photos/500/200?t=123456789" class="card-img-top h-50" style="object-fit: cover;">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold">Carta 2</h5>
+                    <p class="card-text">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc facilisis quis ex
+                         vel accumsan. Quisque fringilla maximus maximus. Integer non pellentesque risus, sit
+                          amet dignissim tellus.  
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+<div class="row mt-5"> <div class="col-10 mx-auto">
+                
+                <table class="table table-bordered">
+                    
+                    <thead class="table-dark">
+                        <tr>
+                            <th scope="col">Columna 1</th>
+                            <th scope="col">Columna 2</th>
+                            <th scope="col">Columna 3</th>
+                        </tr>
+                    </thead>
+                    
+                    <tbody>
+                        <tr>
+                            <td>Valor 1</td>
+                            <td>Valor 2</td>
+                            <td>Valor 3</td>
+                        </tr>
+                        
+                        <tr class="table-secondary" style="--bs-table-bg-opacity: .25;">
+                            <td>Valor 4</td>
+                            <td>Valor 5</td>
+                            <td>Valor 6</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+        </div>
+
+        <div class="row mt-4 mb-5"> <div class="col-12 text-center"> <button type="button" class="btn btn-success px-5 py-2 fw-bold" onclick="rotarImagenes()">
+                    Cambiar imágenes
+                </button>
+
+            </div>
+        </div>
+
+        </div> <footer class="bg-dark text-white text-center py-2 mt-5">
+        <div class="container">
+            <p class="mb-0">© 2026 Mi Sitio Web. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+    function rotarImagenes() {
+        let imagen1 = document.getElementById('img1');
+        let imagen2 = document.getElementById('img2');
+
+        let time = new Date().getTime(); //Tiempo actual nos da un valor "aleatorio" en cada momento.
+
+        imagen1.src = 'https://picsum.photos/500/200?t=' + time;
+        imagen2.src = 'https://picsum.photos/500/200?t=' + (time + 1);
+    }
+    </script>
+</body>
+</html>
